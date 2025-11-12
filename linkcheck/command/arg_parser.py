@@ -24,7 +24,7 @@ from .. import checker, logconf, logger, COMMAND_NAME
 from ..cmdline import LCArgumentParser
 
 # usage texts
-Notes = _(
+Notes = _(  # type: ignore[name-defined]
     """NOTES
  o URLs on the command line starting with "ftp." are treated like
    "ftp://ftp.", URLs starting with "www." are treated like "http://www.".
@@ -40,7 +40,7 @@ Notes = _(
 """
 )
 
-ProxySupport = _(
+ProxySupport = _(  # type: ignore[name-defined]
     """PROXY SUPPORT
 To use a proxy on Unix or Windows set $http_proxy or $https_proxy
 to the proxy URL. The URL should be of the form
@@ -66,7 +66,7 @@ Setting a proxy on the Windows command prompt:
 """
 )
 
-RegularExpressions = _(
+RegularExpressions = _(  # type: ignore[name-defined]
     """REGULAR EXPRESSIONS
 Only Python regular expressions are accepted by LinkChecker.
 See https://docs.python.org/howto/regex.html for an introduction in
@@ -77,7 +77,7 @@ the regular expression.
 """
 )
 
-CookieFormat = _(
+CookieFormat = _(  # type: ignore[name-defined]
     """COOKIE FILES
 A cookie file contains standard RFC 805 header data with the following
 possible names:
@@ -107,7 +107,7 @@ Set-cookie: baggage="elitist"; comment="hologram"
 """
 )
 
-Retval = _(
+Retval = _(  # type: ignore[name-defined]
     r"""RETURN VALUE
 The return value is non-zero when
  o invalid links were found or
@@ -116,7 +116,7 @@ The return value is non-zero when
 """
 )
 
-Examples = _(
+Examples = _(  # type: ignore[name-defined]
     r"""EXAMPLES
 The most common use checks the given domain recursively, plus any
 single URL pointing outside of the domain:
@@ -142,7 +142,7 @@ You can skip the "ftp://" url part if the domain starts with "ftp.":
 """
 )
 
-LoggerTypes = _(
+LoggerTypes = _(  # type: ignore[name-defined]
     r"""OUTPUT TYPES
 Note that by default only errors and warnings are logged.
 You should use the --verbose option to see valid URLs,
@@ -170,7 +170,7 @@ none    Logs nothing. Suitable for debugging or checking the exit code.
 )
 
 Warnings = (
-    _(
+    _(  # type: ignore[name-defined]
         r"""IGNORE WARNINGS
 The following warnings are recognized in the 'ignorewarnings' config
 file entry:

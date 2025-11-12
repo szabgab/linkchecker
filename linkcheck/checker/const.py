@@ -96,25 +96,25 @@ WARN_XML_PARSE_ERROR = "xml-parse-error"
 
 # registered warnings
 Warnings = {
-    WARN_URL_EFFECTIVE_URL: _("The effective URL is different from the original."),
-    WARN_URL_ERROR_GETTING_CONTENT: _("Could not get the content of the URL."),
-    WARN_URL_CONTENT_SIZE_TOO_LARGE: _("The URL content size is too large."),
-    WARN_URL_CONTENT_SIZE_ZERO: _("The URL content size is zero."),
-    WARN_URL_CONTENT_TYPE_UNPARSEABLE: _("The URL content type is not parseable."),
-    WARN_URL_TOO_LONG: _("The URL is longer than the recommended size."),
-    WARN_URL_WHITESPACE: _("The URL contains leading or trailing whitespace."),
-    WARN_FILE_MISSING_SLASH: _("The file: URL is missing a trailing slash."),
-    WARN_FILE_SYSTEM_PATH: _(
+    WARN_URL_EFFECTIVE_URL: _("The effective URL is different from the original."),  # type: ignore[name-defined]
+    WARN_URL_ERROR_GETTING_CONTENT: _("Could not get the content of the URL."),  # type: ignore[name-defined]
+    WARN_URL_CONTENT_SIZE_TOO_LARGE: _("The URL content size is too large."),  # type: ignore[name-defined]
+    WARN_URL_CONTENT_SIZE_ZERO: _("The URL content size is zero."),  # type: ignore[name-defined]
+    WARN_URL_CONTENT_TYPE_UNPARSEABLE: _("The URL content type is not parseable."),  # type: ignore[name-defined]
+    WARN_URL_TOO_LONG: _("The URL is longer than the recommended size."),  # type: ignore[name-defined]
+    WARN_URL_WHITESPACE: _("The URL contains leading or trailing whitespace."),  # type: ignore[name-defined]
+    WARN_FILE_MISSING_SLASH: _("The file: URL is missing a trailing slash."),  # type: ignore[name-defined]
+    WARN_FILE_SYSTEM_PATH: _(  # type: ignore[name-defined]
         "The file: path is not the same as the system specific path."
     ),
-    WARN_FILE_ANCHORCHECK_DIRECTORY: _(
-        "A local directory with an anchor, not supported by AnchorCheck."),
-    WARN_FTP_MISSING_SLASH: _("The ftp: URL is missing a trailing slash."),
-    WARN_HTTP_EMPTY_CONTENT: _("The URL had no content."),
-    WARN_HTTP_COOKIE_STORE_ERROR: _("An error occurred while storing a cookie."),
-    WARN_HTTP_RATE_LIMITED: _("The URL request was rate limited."),
-    WARN_HTTP_REDIRECTED: _("Redirected to a different URL."),
-    WARN_MAIL_NO_MX_HOST: _("The mail MX host could not be found."),
-    WARN_URL_OBFUSCATED_IP: _("The IP is obfuscated."),
-    WARN_XML_PARSE_ERROR: _("XML could not be parsed."),
+    WARN_FILE_ANCHORCHECK_DIRECTORY: _(  # type: ignore[name-defined]
+        "A local directory with an anchor, not supported by AnchorCheck."),  # type: ignore[name-defined]
+    WARN_FTP_MISSING_SLASH: _("The ftp: URL is missing a trailing slash."),  # type: ignore[name-defined]
+    WARN_HTTP_EMPTY_CONTENT: _("The URL had no content."),  # type: ignore[name-defined]
+    WARN_HTTP_COOKIE_STORE_ERROR: _("An error occurred while storing a cookie."),  # type: ignore[name-defined]
+    WARN_HTTP_RATE_LIMITED: _("The URL request was rate limited."),  # type: ignore[name-defined]
+    WARN_HTTP_REDIRECTED: _("Redirected to a different URL."),  # type: ignore[name-defined]
+    WARN_MAIL_NO_MX_HOST: _("The mail MX host could not be found."),  # type: ignore[name-defined]
+    WARN_URL_OBFUSCATED_IP: _("The IP is obfuscated."),  # type: ignore[name-defined]
+    WARN_XML_PARSE_ERROR: _("XML could not be parsed."),  # type: ignore[name-defined]
 }

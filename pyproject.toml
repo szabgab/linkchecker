@@ -107,7 +107,6 @@ exclude = [
 ignore_missing_imports = true
 disable_error_code = [
     "import-untyped",
-    "name-defined",
     "assignment",
     "var-annotated",
     "func-returns-value",
